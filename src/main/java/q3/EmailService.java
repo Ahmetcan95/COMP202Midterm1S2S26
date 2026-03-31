@@ -6,3 +6,11 @@ package q3;
 //
 //Must implement NotificationService
 //Print: "Sending Email: " + message
+public class EmailService implements NotificationService{
+
+
+    @Override
+    public void send(String message) {
+        System.out.println("Sending Email: " + message);
+    }
+}

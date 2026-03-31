@@ -3,6 +3,7 @@ package q1;
 public class EmailDecorator extends NotifierDecorator {
 
     public EmailDecorator(Notifier notifier) {
+
         super(notifier);
     }
 
@@ -11,5 +12,6 @@ public class EmailDecorator extends NotifierDecorator {
         // TODO:
         // 1. Call parent behavior
         // 2. Add email sending functionality
+        notifier.send("Sending Email: " +message);
     }
 }

@@ -11,5 +11,6 @@ public class SMSDecorator extends NotifierDecorator {
         // TODO:
         // 1. Call parent behavior
         // 2. Add SMS sending functionality
+        notifier.send("Sending SMS: " +message);
     }
 }

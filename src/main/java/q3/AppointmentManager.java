@@ -3,10 +3,15 @@ package q3;
 //Depend on NotificationService abstraction
 //Use constructor injection
 public class AppointmentManager {
-    private SMSService smsService = new SMSService();
+    private NotificationService notifier;
+
+    public AppointmentManager(NotificationService notifier){
+        this.notifier = notifier;
+    }
 
     public void notifyPatient(String message) {
-        smsService.sendSMS(message);
+        
+        notifier.send(message);
     }
 }
 

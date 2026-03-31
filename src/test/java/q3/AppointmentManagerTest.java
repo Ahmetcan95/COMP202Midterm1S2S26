@@ -2,7 +2,7 @@ package q3;
 
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-import q1.NotificationService;
+import q3.NotificationService;
 
 import java.io.ByteArrayOutputStream;
 import java.io.PrintStream;
